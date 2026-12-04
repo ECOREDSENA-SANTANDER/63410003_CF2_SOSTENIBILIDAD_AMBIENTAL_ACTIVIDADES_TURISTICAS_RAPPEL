@@ -367,7 +367,7 @@
             .row.justify-content-center.mb-0
               .col-sm-12.col-lg-6.px-4.py-4
                 p.mb-3 Extraer plantas, recolectar rocas, intervenir formaciones, realizar inscripciones sobre superficies naturales o modificar elementos del paisaje puede producir alteraciones acumulativas cuando estas conductas se repiten.
-                p.mb-0 n escenarios de #[i rappel], este principio implica evitar modificaciones ambientales innecesarias durante la preparación o permanencia del grupo y procurar mantener las condiciones naturales del espacio dentro de los procedimientos técnicos, autorizaciones o requisitos aplicables. Este criterio adquiere especial importancia en ecosistemas sensibles, áreas con valores geológicos particulares, espacios protegidos o territorios sujetos a medidas especiales de manejo.
+                p.mb-0 En escenarios de #[i rappel], este principio implica evitar modificaciones ambientales innecesarias durante la preparación o permanencia del grupo y procurar mantener las condiciones naturales del espacio dentro de los procedimientos técnicos, autorizaciones o requisitos aplicables. Este criterio adquiere especial importancia en ecosistemas sensibles, áreas con valores geológicos particulares, espacios protegidos o territorios sujetos a medidas especiales de manejo.
               .col-sm-12.col-lg-6.d-none.d-lg-block
                 img(src='@/assets/curso/temas/t1/31.png')
 
